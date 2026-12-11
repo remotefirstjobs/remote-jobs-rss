@@ -115,7 +115,8 @@ they go live, see the paid plans of the [Remote Jobs API](https://remotefirstjob
 
 Questions and reports go through the [contact page](https://remotefirstjobs.com/contact-us).
 
-Previously JobsCollider: links to the old repo and site redirect here.
+Remote First Jobs was previously called JobsCollider. Links to the old repo redirect here, and jobscollider.com
+feed URLs redirect to remotefirstjobs.com.
 
 ## License
 
