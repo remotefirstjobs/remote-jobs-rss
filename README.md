@@ -1,16 +1,16 @@
 # Remote Jobs RSS
 
-## About JobsCollider
+## About Remote First Jobs
 
-JobsCollider hosts one of the largest collections of remote and work-from-home job listings. 
-Check out our website at [JobsCollider](https://jobscollider.com/) to browse through tens of thousands opportunities across various categories and industries.
+Remote First Jobs hosts one of the largest collections of remote and work-from-home job listings. 
+Check out our website at [Remote First Jobs](https://remotefirstjobs.com/) to browse through tens of thousands opportunities across various categories and industries.
 
-We also provide [Remote Jobs API](https://github.com/jobscollider/remote-jobs-api).
+We also provide [Remote Jobs API](https://github.com/remotefirstjobs/remote-jobs-api).
 
 ## Access and Usage Rules
 
-- **Do not submit jobs from JobsCollider to third-party websites**, such as LinkedIn Jobs or Google Jobs.
-- **Link back to the JobsCollider URL and mention JobsCollider as a source** when using our feeds.
+- **Do not submit jobs from Remote First Jobs to third-party websites**, such as LinkedIn Jobs or Google Jobs.
+- **Link back to the Remote First Jobs URL and mention Remote First Jobs as a source** when using our feeds.
 - **Failure to follow these rules may result in denial of access** to the feeds.
 
 ## RSS Feeds Overview
@@ -20,9 +20,9 @@ Feeds are updated every hour, containing jobs posted a day earlier to ensure sea
 
 Real-time RSS feeds are also available, please contact us for more information.
 
-The base URL for JobsCollider RSS feeds containing all remote jobs is:
+The base URL for Remote First Jobs RSS feeds containing all remote jobs is:
 
-    https://jobscollider.com/remote-jobs.rss
+    https://remotefirstjobs.com/rss/jobs.rss
 
 Use this URL in your preferred RSS reader to subscribe and receive the latest job postings directly.
 
@@ -30,23 +30,23 @@ Use this URL in your preferred RSS reader to subscribe and receive the latest jo
 
 Each category has its own RSS feed. You can use the following URLs to subscribe to specific categories:
 
-- [Software Development](<https://jobscollider.com/remote-software-development-jobs.rss>)
-- [Cybersecurity](<https://jobscollider.com/remote-cybersecurity-jobs.rss>)
-- [Customer Service](<https://jobscollider.com/remote-customer-service-jobs.rss>)
-- [Design](<https://jobscollider.com/remote-design-jobs.rss>)
-- [Marketing](<https://jobscollider.com/remote-marketing-jobs.rss>)
-- [Sales](<https://jobscollider.com/remote-sales-jobs.rss>)
-- [Product](<https://jobscollider.com/remote-product-jobs.rss>)
-- [Business](<https://jobscollider.com/remote-business-jobs.rss>)
-- [Data](<https://jobscollider.com/remote-data-jobs.rss>)
-- [DevOps](<https://jobscollider.com/remote-devops-jobs.rss>)
-- [Finance & Legal](<https://jobscollider.com/remote-finance-legal-jobs.rss>)
-- [Human Resources](<https://jobscollider.com/remote-human-resources-jobs.rss>)
-- [QA](<https://jobscollider.com/remote-qa-jobs.rss>)
-- [Writing](<https://jobscollider.com/remote-writing-jobs.rss>)
-- [Project Management](<https://jobscollider.com/remote-project-management-jobs.rss>)
-- [All Others](<https://jobscollider.com/remote-all-others-jobs.rss>)
+- [Software Development](<https://remotefirstjobs.com/rss/jobs/software-development.rss>)
+- [Cybersecurity](<https://remotefirstjobs.com/rss/jobs/cybersecurity.rss>)
+- [Customer Service](<https://remotefirstjobs.com/rss/jobs/customer-service.rss>)
+- [Design](<https://remotefirstjobs.com/rss/jobs/design.rss>)
+- [Marketing](<https://remotefirstjobs.com/rss/jobs/marketing.rss>)
+- [Sales](<https://remotefirstjobs.com/rss/jobs/sales.rss>)
+- [Product](<https://remotefirstjobs.com/rss/jobs/product.rss>)
+- [Business](<https://remotefirstjobs.com/rss/jobs/business.rss>)
+- [Data](<https://remotefirstjobs.com/rss/jobs/data.rss>)
+- [DevOps](<https://remotefirstjobs.com/rss/jobs/devops.rss>)
+- [Finance & Legal](<https://remotefirstjobs.com/rss/jobs/finance-legal.rss>)
+- [Human Resources](<https://remotefirstjobs.com/rss/jobs/hr.rss>)
+- [QA](<https://remotefirstjobs.com/rss/jobs/qa.rss>)
+- [Writing](<https://remotefirstjobs.com/rss/jobs/writing.rss>)
+- [Project Management](<https://remotefirstjobs.com/rss/jobs/project-management.rss>)
+- [All Others](<https://remotefirstjobs.com/rss/jobs.rss>)
 
 ## Contact Us
 
-If you have any questions or need further assistance, feel free to reach out to us at [hello@jobscollider.com](mailto:hello@jobscollider.com)
+If you have any questions or need further assistance, feel free to reach out to us at [support@remotefirstjobs.com](mailto:support@remotefirstjobs.com)
