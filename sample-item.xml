@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The shape of a Remote First Jobs feed with one item. The job is a placeholder. -->
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Remote Python Jobs RSS - RemoteFirstJobs.com</title>
+    <link>https://remotefirstjobs.com/rss/jobs/python.rss</link>
+    <description>Remote Python Jobs RSS Feed - RemoteFirstJobs.com</description>
+    <image>
+      <url>https://remotefirstjobs.com/web-app-manifest-512x512.png</url>
+      <title>Remote First Jobs Logo</title>
+      <link>https://remotefirstjobs.com/rss/jobs/python.rss</link>
+    </image>
+    <item>
+      <title>Senior Python Engineer at Acme</title>
+      <link>https://remotefirstjobs.com/companies/acme/jobs/senior-python-engineer-123456</link>
+      <description>Acme builds the data services behind online stores. As a Senior Python Engineer you will design APIs, own a part of the platform end to end and work with a small remote team across Europe. You will write Python every day, review code and help shape how the team ships. We hire from anywhere in…</description>
+      <guid isPermaLink="false">senior-python-engineer-123456</guid>
+      <pubDate>Fri, 11 Dec 2026 13:25:42 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
