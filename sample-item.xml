@@ -3,12 +3,12 @@
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Remote Python Jobs RSS - RemoteFirstJobs.com</title>
-    <link>https://remotefirstjobs.com/rss/jobs/python.rss</link>
+    <link>https://remotefirstjobs.com/jobs/python</link>
     <description>Remote Python Jobs RSS Feed - RemoteFirstJobs.com</description>
     <image>
       <url>https://remotefirstjobs.com/web-app-manifest-512x512.png</url>
       <title>Remote First Jobs Logo</title>
-      <link>https://remotefirstjobs.com/rss/jobs/python.rss</link>
+      <link>https://remotefirstjobs.com/jobs/python</link>
     </image>
     <item>
       <title>Senior Python Engineer at Acme</title>
