@@ -6,6 +6,8 @@ All notable changes to this repo are in this file. The format follows
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-14
+
 ### Added
 
 - `remote-jobs.opml`: every category feed and the all-jobs feed, for import into an RSS reader.
@@ -19,4 +21,5 @@ All notable changes to this repo are in this file. The format follows
 - README rewritten from what the feeds serve: the newest 100 jobs a feed, each at least 6 hours old, with a
   300-character excerpt.
 
-[Unreleased]: https://github.com/remotefirstjobs/remote-jobs-rss/commits/main
+[Unreleased]: https://github.com/remotefirstjobs/remote-jobs-rss/compare/v1.0.0...main
+[1.0.0]: https://github.com/remotefirstjobs/remote-jobs-rss/releases/tag/v1.0.0
