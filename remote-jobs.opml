@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Remote First Jobs: remote jobs RSS feeds</title>
+    <ownerName>Remote First Jobs</ownerName>
+    <docs>https://opml.org/spec2.opml</docs>
+  </head>
+  <body>
+    <outline text="Remote First Jobs" title="Remote First Jobs">
+      <outline type="rss" text="All remote jobs" title="All remote jobs" xmlUrl="https://remotefirstjobs.com/rss/jobs.rss" htmlUrl="https://remotefirstjobs.com/jobs"/>
+      <outline type="rss" text="Remote Software Development jobs" title="Remote Software Development jobs" xmlUrl="https://remotefirstjobs.com/rss/jobs/software-development.rss" htmlUrl="https://remotefirstjobs.com/jobs/software-development"/>
+      <outline type="rss" text="Remote Cybersecurity jobs" title="Remote Cybersecurity jobs" xmlUrl="https://remotefirstjobs.com/rss/jobs/cybersecurity.rss" htmlUrl="https://remotefirstjobs.com/jobs/cybersecurity"/>
+      <outline type="rss" text="Remote Customer Service jobs" title="Remote Customer Service jobs" xmlUrl="https://remotefirstjobs.com/rss/jobs/customer-service.rss" htmlUrl="https://remotefirstjobs.com/jobs/customer-service"/>
+      <outline type="rss" text="Remote Design jobs" title="Remote Design jobs" xmlUrl="https://remotefirstjobs.com/rss/jobs/design.rss" htmlUrl="https://remotefirstjobs.com/jobs/design"/>
+      <outline type="rss" text="Remote Marketing jobs" title="Remote Marketing jobs" xmlUrl="https://remotefirstjobs.com/rss/jobs/marketing.rss" htmlUrl="https://remotefirstjobs.com/jobs/marketing"/>
+      <outline type="rss" text="Remote Sales jobs" title="Remote Sales jobs" xmlUrl="https://remotefirstjobs.com/rss/jobs/sales.rss" htmlUrl="https://remotefirstjobs.com/jobs/sales"/>
+      <outline type="rss" text="Remote Product jobs" title="Remote Product jobs" xmlUrl="https://remotefirstjobs.com/rss/jobs/product.rss" htmlUrl="https://remotefirstjobs.com/jobs/product"/>
+      <outline type="rss" text="Remote Business jobs" title="Remote Business jobs" xmlUrl="https://remotefirstjobs.com/rss/jobs/business.rss" htmlUrl="https://remotefirstjobs.com/jobs/business"/>
+      <outline type="rss" text="Remote Data jobs" title="Remote Data jobs" xmlUrl="https://remotefirstjobs.com/rss/jobs/data.rss" htmlUrl="https://remotefirstjobs.com/jobs/data"/>
+      <outline type="rss" text="Remote DevOps jobs" title="Remote DevOps jobs" xmlUrl="https://remotefirstjobs.com/rss/jobs/devops.rss" htmlUrl="https://remotefirstjobs.com/jobs/devops"/>
+      <outline type="rss" text="Remote Finance &amp; Legal jobs" title="Remote Finance &amp; Legal jobs" xmlUrl="https://remotefirstjobs.com/rss/jobs/finance-legal.rss" htmlUrl="https://remotefirstjobs.com/jobs/finance-legal"/>
+      <outline type="rss" text="Remote Human Resources jobs" title="Remote Human Resources jobs" xmlUrl="https://remotefirstjobs.com/rss/jobs/hr.rss" htmlUrl="https://remotefirstjobs.com/jobs/hr"/>
+      <outline type="rss" text="Remote QA jobs" title="Remote QA jobs" xmlUrl="https://remotefirstjobs.com/rss/jobs/qa.rss" htmlUrl="https://remotefirstjobs.com/jobs/qa"/>
+      <outline type="rss" text="Remote Writing jobs" title="Remote Writing jobs" xmlUrl="https://remotefirstjobs.com/rss/jobs/writing.rss" htmlUrl="https://remotefirstjobs.com/jobs/writing"/>
+      <outline type="rss" text="Remote Project Management jobs" title="Remote Project Management jobs" xmlUrl="https://remotefirstjobs.com/rss/jobs/project-management.rss" htmlUrl="https://remotefirstjobs.com/jobs/project-management"/>
+    </outline>
+  </body>
+</opml>
